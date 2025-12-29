@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/focus-pomodoro/static/css/main.681cf97b.css",
+    "main.js": "/focus-pomodoro/static/js/main.96348811.js",
+    "static/media/bell-start.mp3": "/focus-pomodoro/static/media/bell-start.d01df824ed47a5e67a5b.mp3",
+    "static/media/bell-finish.mp3": "/focus-pomodoro/static/media/bell-finish.6b59c479066c2647a002.mp3",
+    "index.html": "/focus-pomodoro/index.html",
+    "main.681cf97b.css.map": "/focus-pomodoro/static/css/main.681cf97b.css.map",
+    "main.96348811.js.map": "/focus-pomodoro/static/js/main.96348811.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.681cf97b.css",
+    "static/js/main.96348811.js"
+  ]
+}
