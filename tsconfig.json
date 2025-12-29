@@ -22,5 +22,17 @@
   },
   "include": [
     "src"
-  ]
+  ],
+
+  "ts-node": {
+    "files": true
+  },
+
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+
 }
+

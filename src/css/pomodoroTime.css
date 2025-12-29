@@ -1,0 +1,54 @@
+/* Inputs de Minuto/Segundo */
+input {
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid #44475a;
+  color: var(--text-main);
+  font-size: 3.5em;
+  width: 2.5em;
+  margin: 0 0.2em;
+  padding: 0.1em;
+  text-align: center;
+  outline: none;
+}
+
+input:focus {
+  border-bottom-color: var(--accent-color);
+}
+
+.div-inputs {
+  margin-top: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.div-btn-comands {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+  gap: 3vw;
+}
+
+.btn-comands {
+  font-size: 1.2em;
+  background-color: transparent;
+  color: var(--text-main);
+  border: 2px solid var(--accent-color);
+  border-radius: 25px;
+  padding: 10px 30px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.btn-comands:hover {
+  background-color: var(--accent-color);
+  color: var(--bg-page);
+  transform: translateY(-3px);
+}
+
+.btn-comands:active {
+  transform: translateY(0);
+}
